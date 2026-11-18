@@ -100,3 +100,7 @@ Reconstructed the entry from the pack's confirmed/corrected/bestMaterial claims 
 ## Pipeline notes for this run
 
 Following the same pattern as the Sawtooth NRA rewrite: after the repair round, the re-verifier found neutrality now passing but flagged three small remaining issues — an altered direct Begbie quotation (punctuation/wording drifted from the pack's exact text), a causal phrase drifted from the pack ("too deep to bother with" vs. the pack's "unlikely to hold gold"), and an unattributed interpretive aside about the Cariboo Sentinel's role — plus one overlong, multi-aside sentence flagged as a style violation. All four were simple, mechanical, pack-consistent text fixes corrected by hand (restoring the pack's exact quotation and wording, cutting the interpretive claim, and splitting the long sentence) rather than spending a third paid agent round, per Charles's standing instruction to protect his weekly usage.
+
+## Book-list desync found and fixed (2026-09-09)
+
+The 2026-08-18 book-citation audit dropped a fabricated "The Fraser River Gold Rush" (Daniel Francis) citation from the **live** `src/content/locations/barkerville-historic-town.md`, keeping only the confirmed Richard Thomas Wright book. That fix was never carried over to `rewrites/barkerville-historic-town.md`, which kept both books — including the fabricated one — until this session. `rewrites/barkerville-historic-town.md`'s `books:` field now matches the live file exactly.

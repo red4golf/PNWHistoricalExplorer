@@ -54,11 +54,13 @@ graduated to a full verified pass or (for the aviation book-citation-only fixes)
 resolved via the "Jet City Rewind" book search documented above. None remain in this
 tier.
 
-## Next up (Charles, 2026-09-24)
+## Next up (Charles, 2026-09-24) — DONE 2026-10-04
 
-**vancouver-barracks**, then **port-gamble-historic-town** — take these before anything else in the list below. See `rewrites/REVIEW-TRACKER.md` → NEXT UP.
+**vancouver-barracks**, then **port-gamble-historic-town** — both completed a full research/write/verify/hand-fix pass this session and moved to REVIEW-TRACKER.md's DONE table. Their AUDIO-TRACKER.md rows have been updated (Entry status → verified, Can start → ready).
 
-## Full list (34 entries, worst style-risk first)
+## Full list (30 entries, worst style-risk first)
+
+Update 2026-10-04: frog-rock (67) and camp-yeomalt-cabin (66) — the next two worst-scoring non-held entries after Charles's two explicit priority items above — completed a full research/write/verify/hand-fix pass this session and moved to REVIEW-TRACKER.md's DONE table. Removed from the list below, along with vancouver-barracks (33) and port-gamble-historic-town (20), both completed as Charles's explicit priority (see note above).
 
 Update 2026-09-11: duwamish-longhouse (142) and port-blakely-mill-site (120) — the two worst-scoring non-held entries — completed a full research/write/verify pass this session and moved to REVIEW-TRACKER.md's DONE table. Removed from the list below.
 
@@ -87,8 +89,6 @@ Update 2026-09-22 (later same session): fort-clatsop-national-memorial (74), cla
 | mashel-prairie | Indigenous Heritage | Y | 88 | 3 |  |
 | treaty-rock | Indigenous Heritage | Y | 83 | 2 |  |
 | fay-bainbridge-park | Indigenous Heritage | Y | 68 | 4 |  |
-| frog-rock | Landmarks and Memorials |  | 67 | 3 |  |
-| camp-yeomalt-cabin | Landmarks and Memorials |  | 66 | 0 |  |
 | ebeys-landing-national-historical-reserve | Towns and Settlements |  | 64 | 2 | "Ebeys Landing: Island in Time" by Island County Historical Society — vague org-as-author, unverified |
 | tillamook-rock-lighthouse | Maritime |  | 62 | 2 |  |
 | glacier-national-park | Natural Wonders |  | 58 | 2 | "Glacier National Park: Crown Jewel of the Continent" by Will MacPheat — author name not recognized, possibly fabricated |
@@ -100,7 +100,6 @@ Update 2026-09-22 (later same session): fort-clatsop-national-memorial (74), cla
 | celilo-falls | Indigenous Heritage | Y | 44 | 2 |  |
 | underground-seattle | Towns and Settlements |  | 39 | 2 |  |
 | snoqualmie-falls | Natural Wonders |  | 38 | 2 | "A Guide to the Indian Tribes of the Pacific Northwest" by Ruby, Brown, Collins, Trafzer — real book by Ruby & Brown; 4th co-author Trafzer not recalled as credited - possible fabricated addition |
-| vancouver-barracks | Military and Conflict |  | 33 | 2 |  |
 | shanghai-tunnels-portland | Maritime |  | 30 | 2 | "Shanghai Tunnels of Portland" by William Bottoms — author/title combo not recognized, possibly fabricated |
 | ye-olde-curiosity-shop | Culture and Community |  | 30 | 0 |  |
 | oregon-vortex | Natural Wonders |  | 28 | 2 |  |
@@ -108,13 +107,12 @@ Update 2026-09-22 (later same session): fort-clatsop-national-memorial (74), cla
 | yama-village-historic-site | Culture and Community |  | 26 | 2 |  |
 | bloedel-reserve | Natural Wonders |  | 24 | 2 |  |
 | historic-port-townsend---victorian-seaport | Towns and Settlements |  | 22 | 2 |  |
-| port-gamble-historic-town | Towns and Settlements |  | 20 | 2 | "Mill Town: Reckoning with What Remains" by Kerri Arseneault — this real book is about Millinocket, MAINE, not Port Gamble WA - likely wrong-context citation |
 | port-madison | Towns and Settlements |  | 6 | 2 |  |
 
 ## Progress
 
-- 61 of 95 entries fully verified (research -> write -> verify -> repair/hand-fix), catalogue record on file. Up from 38: columbia-river-maritime-museum, virginia-city-historic-district, historic-strawberry-fields, and point-no-point-lighthouse completed a full pass 2026-09-13 — the next four worst-scoring non-held entries on this backlog (style-risk 106, 106, 104, and 100; kennewick-man-discovery-site at 99 skipped as Held/Indigenous Heritage). Same day, bowerman-airport-lanas-cafe, fancher-field---first-trans-pacific-landing-site, and sand-point-naval-air-station were closed out via a dedicated book-citation search (see note above) and also moved to verified. Later the same day, bellevue-airfield and carson-mansion each completed a full research/write/verify pass and also moved to verified — closing out the entire 2026-09-10 discipline-board HAND-FIXED cohort. 2026-09-14: manzanar-national-historic-site and coeur-dalene-mission-of-the-sacred-heart (style-risk 93 and 92) completed a full research/write/verify pass and moved to verified. 2026-09-17: walla-walla-valley-wine-country, oregon-trail-interpretive-center, craters-of-the-moon-national-monument, and japanese-american-exclusion-memorial (style-risk 89, 83, 82, 81) completed a full research/write/verify pass and moved to verified. 2026-09-22: bainbridge-island-historic-strawberry-fields, bannack-state-park, jacksonville-historic-district, and fort-ward (style-risk 79, 79, 79, 77) completed a full research/write/verify pass and moved to verified. Later the same day: fort-clatsop-national-memorial, clayton-beach, fort-nisqually-living-history-museum, and shasta-state-historic-park (style-risk 74, 71, 70, 68) completed a full research/write/verify pass and moved to verified.
+- 65 of 95 entries fully verified (research -> write -> verify -> repair/hand-fix), catalogue record on file. Up from 61: vancouver-barracks and port-gamble-historic-town (Charles's explicit 2026-09-24 priority, both audio-blocked) completed a full research/write/verify/hand-fix pass this session, followed by frog-rock and camp-yeomalt-cabin (style-risk 67 and 66, the next two worst-scoring non-held entries) to fill out the batch of 4. All four moved to REVIEW-TRACKER.md's DONE table. Prior to this: columbia-river-maritime-museum, virginia-city-historic-district, historic-strawberry-fields, and point-no-point-lighthouse completed a full pass 2026-09-13 — the next four worst-scoring non-held entries on this backlog (style-risk 106, 106, 104, and 100; kennewick-man-discovery-site at 99 skipped as Held/Indigenous Heritage). Same day, bowerman-airport-lanas-cafe, fancher-field---first-trans-pacific-landing-site, and sand-point-naval-air-station were closed out via a dedicated book-citation search (see note above) and also moved to verified. Later the same day, bellevue-airfield and carson-mansion each completed a full research/write/verify pass and also moved to verified — closing out the entire 2026-09-10 discipline-board HAND-FIXED cohort. 2026-09-14: manzanar-national-historic-site and coeur-dalene-mission-of-the-sacred-heart (style-risk 93 and 92) completed a full research/write/verify pass and moved to verified. 2026-09-17: walla-walla-valley-wine-country, oregon-trail-interpretive-center, craters-of-the-moon-national-monument, and japanese-american-exclusion-memorial (style-risk 89, 83, 82, 81) completed a full research/write/verify pass and moved to verified. 2026-09-22: bainbridge-island-historic-strawberry-fields, bannack-state-park, jacksonville-historic-district, and fort-ward (style-risk 79, 79, 79, 77) completed a full research/write/verify pass and moved to verified. Later the same day: fort-clatsop-national-memorial, clayton-beach, fort-nisqually-living-history-museum, and shasta-state-historic-park (style-risk 74, 71, 70, 68) completed a full research/write/verify pass and moved to verified.
 - 0 of 95 remain hand-fixed-only per the 2026-09-10 discipline board review. That tier is now empty — see `REVIEW-TRACKER.md`'s "HAND-FIXED" section.
-- 34 of 95 remain on this list, fully untouched.
-- Of those 34, 12 are Indigenous Heritage / held pending the third-reviewer process.
-- 22 are eligible for the normal pipeline right now.
+- 30 of 95 remain on this list, fully untouched.
+- Of those 30, 12 are Indigenous Heritage / held pending the third-reviewer process.
+- 18 are eligible for the normal pipeline right now.

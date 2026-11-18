@@ -103,3 +103,7 @@ Two bugs in the pnw-explorer-board skill scripts were hit and patched locally th
 2. `workflows/repair-one.js` had an unescaped literal backtick inside its outer template literal (`` The `notice` prompts... ``), a syntax error that would have failed on first use. Also had hardcoded, entry-specific "items to get right" text left over from a different entry (Duwamish/Museum of Flight), generalized to apply correctly to any entry.
 
 After the repair round, the re-verifier found two small remaining issues (a ghost-town-date temporal reversal, and an unattested Highway 75/canyon detail in the opening and closing). Both were simple, mechanical, pack-consistent text fixes — corrected by hand rather than spending a third paid agent round on them.
+
+## Book-list desync found and fixed (2026-09-09)
+
+The 2026-08-18 book-citation audit dropped both original citations from the **live** `src/content/locations/sawtooth-national-recreation-area.md` (one fabricated ASIN under "Sawtooth Wilderness" by Tom Lopez, one invented author "Tom Klokke" under "Idaho Mountain Ranges") and replaced them with a single verified real book, "Idaho Mountain Ranges" by George Wuerthner. That fix was never carried over to `rewrites/sawtooth-national-recreation-area.md`, which kept both bad citations until this session. `rewrites/sawtooth-national-recreation-area.md`'s `books:` field now matches the live file exactly.
