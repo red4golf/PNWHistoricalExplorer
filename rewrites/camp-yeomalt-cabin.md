@@ -9,24 +9,25 @@ coordinates:
   lat: 47.632355
   lng: -122.49625
 description: "A WPA-built log cabin on Bainbridge Island, raised by unemployed islanders in 1935 and still standing with its saddle-notched corners and twin-flue stone chimney."
-notice: |
-  Look for the hand-peeled fir logs and their saddle-notched corners, overhanging at random lengths with a double bevel.
-  A stone chimney rises more than 21 feet behind the cabin and holds two separate flues, one for the exterior fireplace, one for the interior hearth.
-  The cabin sits on roughly three wooded acres and is available for public rental.
-heroImage: ""
-audio: ""
+notice:
+  - "Look for the hand-peeled fir logs and their saddle-notched corners, overhanging at random lengths with a double bevel."
+  - "A stone chimney rises more than 21 feet behind the cabin and holds two separate flues, one for the exterior fireplace, one for the interior hearth."
+  - "The cabin sits on roughly three wooded acres and is available for public rental."
+heroImage: null
+audio: null
 books: []
 sourceId: 152
 factcheck:
   status: "corrected"
   lastChecked: "2026-10-04"
   reviewer: "pnw-explorer-board pipeline"
-  sourceTier: "NRHP nomination document (#05001351), Bainbridge Island Park & Recreation District, Historic Seattle, Washington Trust for Historic Preservation"
+  sourceTier: "primary"
   claimsTotal: 23
   claimsCited: 23
   openFlags: 0
   neutrality: "pass"
   notes: |
+    Sources used: NRHP nomination document (#05001351), Bainbridge Island Park & Recreation District, Historic Seattle, Washington Trust for Historic Preservation.
     Full research → write → verify → hand-fix pass. The writer draft correctly
     implemented every major correction from the research pack on the first attempt
     (deleting the fabricated "no nails or screws" claim and the fabricated contractor

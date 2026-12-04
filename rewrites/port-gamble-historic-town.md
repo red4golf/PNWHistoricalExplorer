@@ -9,22 +9,24 @@ coordinates:
   lat: 47.8552
   lng: -122.5834
 description: "A company lumber town frozen in time on Kitsap County's bluffs, where white clapboard houses still stand above Puget Sound."
-notice: |
-  What you're looking at today is largely what mill workers and managers saw a century ago: white clapboard houses along Rainier Avenue, St. Paul's Episcopal Church, and the Buena Vista Cemetery on the bluff above town. Most of the original 1850s-1900s structures still occupy their original lots.
-heroImage: ""
-audio: ""
+notice:
+  - "What you're looking at today is largely what mill workers and managers saw a century ago: white clapboard houses along Rainier Avenue, St. Paul's Episcopal Church, and the Buena Vista Cemetery on the bluff above town."
+  - "Most of the original 1850s-1900s structures still occupy their original lots."
+heroImage: null
+audio: null
 books: []
 sourceId: 144
 factcheck:
   status: "corrected"
   lastChecked: "2026-10-04"
   reviewer: "pnw-explorer-board pipeline"
-  sourceTier: "HistoryLink, NRHP/NHL nomination, SAH Archipedia, UW Pacific Coast Architecture Database, KING5 News"
+  sourceTier: "secondary"
   claimsTotal: 22
   claimsCited: 22
   openFlags: 0
-  neutrality: "corrected"
+  neutrality: "pass"
   notes: |
+    Sources used: HistoryLink, NRHP/NHL nomination, SAH Archipedia, UW Pacific Coast Architecture Database, KING5 News.
     Full research → write → verify → hand-fix pass. Verify caught seven issues, all
     hand-fixed: an invented "General Store" (named twice, nowhere in the research pack —
     removed both times); an invented architectural style for St. Paul's Episcopal Church

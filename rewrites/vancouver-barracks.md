@@ -9,24 +9,30 @@ coordinates:
   lat: 45.6269508
   lng: -122.6630711
 description: "A frontier Army post on the Columbia where Grant farmed, Marshall commanded, and seventy future generals served, now a historic district you can walk."
-notice: |
-  Officers Row's Victorian homes still line the street here, open for walking and, at the Grant House, for dinner. The National Cemetery and Pearson Airfield's Air Museum are both on the grounds and open to visitors.
-heroImage: ""
-audio: ""
+notice:
+  - "Officers Row's Victorian homes still line the street here, open for walking and, at the Grant House, for dinner."
+  - "The National Cemetery and Pearson Airfield's Air Museum are both on the grounds and open to visitors."
+heroImage: null
+audio: null
 books:
-  - "Northwest Bastion: The U.S. Army Barracks at Vancouver, 1849-1916 by Ted Van Arsdol"
-  - "Exploring Fort Vancouver by Douglas C. Wilson and Theresa E. Langford"
+  - title: "Northwest Bastion: The U.S. Army Barracks at Vancouver, 1849-1916"
+    author: "Ted Van Arsdol"
+    url: null
+  - title: "Exploring Fort Vancouver"
+    author: "Douglas C. Wilson and Theresa E. Langford"
+    url: null
 sourceId: 148
 factcheck:
   status: "corrected"
   lastChecked: "2026-10-04"
   reviewer: "pnw-explorer-board pipeline"
-  sourceTier: "NPS, HistoryLink, Oregon Encyclopedia, Marshall Foundation, The Columbian, BlackPast, German War Graves Commission"
+  sourceTier: "primary"
   claimsTotal: 24
   claimsCited: 24
   openFlags: 0
-  neutrality: "corrected"
+  neutrality: "pass"
   notes: |
+    Sources used: NPS, HistoryLink, Oregon Encyclopedia, Marshall Foundation, The Columbian, BlackPast, German War Graves Commission.
     Full research → write → verify → hand-fix pass. Verify caught nine issues in the first
     draft, all hand-fixed rather than spending a repair round: a fabricated quote
     attributed to HistoryLink describing Grant's house as a "prefabricated two-story
